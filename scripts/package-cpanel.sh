@@ -94,7 +94,7 @@ fi
 if [ "$FAILURES" -gt 0 ]; then
     echo ""
     echo "✗ Audit failed with $FAILURES issue(s). No archive written." >&2
-    echo "  Fix the exclude lists in build.sh and scripts/copy-dist.js, then rebuild." >&2
+    echo "  Fix the passthrough list in build.sh, then rebuild." >&2
     exit 1
 fi
 echo "  No development files, dependencies, or credentials found."
